@@ -1,0 +1,29 @@
+[
+  {
+    "session_id": "VDI-1042",
+    "user": "demo.user1",
+    "status": "connected",
+    "cpu_percent": 42,
+    "memory_percent": 61,
+    "latency_ms": 38,
+    "profile_loaded": true
+  },
+  {
+    "session_id": "VDI-1043",
+    "user": "demo.user2",
+    "status": "connected",
+    "cpu_percent": 96,
+    "memory_percent": 93,
+    "latency_ms": 51,
+    "profile_loaded": true
+  },
+  {
+    "session_id": "VDI-1044",
+    "user": "demo.user3",
+    "status": "disconnected",
+    "cpu_percent": 5,
+    "memory_percent": 34,
+    "latency_ms": 210,
+    "profile_loaded": false
+  }
+]
